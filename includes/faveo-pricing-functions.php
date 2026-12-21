@@ -102,7 +102,7 @@ function fhai_calling($atts) {
             break;
         }
     }
-    
+
     $fhai_currency_code = $fhai_products_data['currency'] ?? null;
     $fhai_currency_symbol =
     $fhai_products_data['currency_symbol']
